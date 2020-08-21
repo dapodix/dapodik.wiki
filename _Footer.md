@@ -1,0 +1,1 @@
+Wiki dari [dapodik](https://github.com/hexatester/dapodik/) © Hak Cipta 2015-2020 – Licensed by Creative Commons
