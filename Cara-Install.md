@@ -1,7 +1,8 @@
 # Cara menginstall / memasang aplikasi
-> [Install Python](#Install-Python)
-> [Install Aplikasi](#Install-Aplikasi)
-> [Update Aplikasi](#Update-Aplikasi)
+
+* [Install Python](#Install-Python)
+* [Install Aplikasi](#Install-Aplikasi)
+* [Update Aplikasi](#Update-Aplikasi)
 
 ***
 Aplikasi membutuhkan python
