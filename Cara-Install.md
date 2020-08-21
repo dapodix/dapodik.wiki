@@ -18,7 +18,9 @@ Aplikasi membutuhkan python
 1. Pastikan [python sudah terinstall](#Install-Python)
 2. Buka cmd / powershell dengan menekan `Windows dan x` secara bersamaan lalu pilih `Command Prompt` atau `Windows Powershell`
 3. Lalu ketik `pip install dapodik` tekan enter
-4. Setelah itu anda bisa menjalankan aplikasi dengan menjalankan perintah `python -m dapodik`
+4. Selesai
+
+### Dokumentasi belum tersedia
 
 ## Update Aplikasi
 
